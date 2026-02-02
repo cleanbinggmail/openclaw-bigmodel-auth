@@ -1,0 +1,1 @@
+{"id": "bigmodel-auth", "providers": ["bigmodel"], "configSchema": {"type": "object", "additionalProperties": false, "properties": {}}}

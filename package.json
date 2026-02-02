@@ -1,0 +1,39 @@
+{
+  "name": "@cleanbing/openclaw-bigmodel-auth",
+  "version": "1.0.0",
+  "description": "OpenClaw 智谱AI (BigModel) provider plugin with API key authentication",
+  "type": "module",
+  "main": "index.ts",
+  "files": [
+    "index.ts",
+    "openclaw.plugin.json"
+  ],
+  "keywords": [
+    "openclaw",
+    "plugin",
+    "bigmodel",
+    "智谱AI",
+    "glm",
+    "provider",
+    "ai"
+  ],
+  "author": "cleanbing",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cleanbing/openclaw-bigmodel-auth.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cleanbing/openclaw-bigmodel-auth/issues"
+  },
+  "homepage": "https://github.com/cleanbing/openclaw-bigmodel-auth#readme",
+  "openclaw": {
+    "extensions": ["./index.ts"]
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.1.0"
+  },
+  "devDependencies": {
+    "openclaw": "workspace:*"
+  }
+}
